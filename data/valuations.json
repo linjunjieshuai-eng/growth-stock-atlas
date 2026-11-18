@@ -1,0 +1,2248 @@
+{
+  "asOf": "2026-11-18",
+  "asOfFrom": "2026-11-18",
+  "stocks": [
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "asOf": "2026-11-18",
+      "price": 160.0,
+      "shares": 13.94737276,
+      "marketCap": 2231.5796416000003,
+      "value": 9038.032928826176,
+      "ratio": 4.050060665702291,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 3.050060665702291,
+      "fairPrice": 648.0097065123666,
+      "reverseValue": 2244.7526178269063,
+      "reverseRatio": 1.005902982793597,
+      "reverseGap": 0.0059029827935970225,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.19348319192733676,
+      "reverseCagr5": 0.14028233186385908,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 1.05,
+          "reverseGrowth": 0.7,
+          "authorProfit": 194.88664477056233,
+          "reverseProfit": 161.61331517558827
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.6,
+          "reverseGrowth": 0.0,
+          "authorProfit": 311.8186316328997,
+          "reverseProfit": 161.61331517558827
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.45,
+          "reverseGrowth": 0.0,
+          "authorProfit": 452.1370158677046,
+          "reverseProfit": 161.61331517558827
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.05,
+          "authorProfit": 587.7781206280159,
+          "reverseProfit": 169.6939809343677
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.25,
+          "reverseGrowth": 0.08,
+          "authorProfit": 734.7226507850199,
+          "reverseProfit": 183.26949940911712
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.1,
+          "authorProfit": 881.667180942024,
+          "reverseProfit": 201.59644935002885
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.1,
+          "authorProfit": 1013.9172580833275,
+          "reverseProfit": 221.75609428503176
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 1115.3089838916603,
+          "reverseProfit": 243.93170371353497
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1171.0744330862433,
+          "reverseProfit": 256.1282888992117
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1229.6281547405556,
+          "reverseProfit": 268.9347033441723
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1291.1095624775835,
+          "reverseProfit": 282.3814385113809
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1355.6650406014628,
+          "reverseProfit": 296.50051043695
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1423.448292631536,
+          "reverseProfit": 311.3255359587975
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1494.620707263113,
+          "reverseProfit": 326.8918127567374
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1569.3517426262688,
+          "reverseProfit": 343.23640339457427
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1647.8193297575824,
+          "reverseProfit": 360.398223564303
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1730.2102962454617,
+          "reverseProfit": 378.4181347425182
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1816.7208110577349,
+          "reverseProfit": 397.3390414796441
+        }
+      ],
+      "sourceFile": "新易盛简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "asOf": "2026-11-18",
+      "price": 393.0,
+      "shares": 11.77909641,
+      "marketCap": 4629.18488913,
+      "value": 15248.792875809417,
+      "ratio": 3.2940557011701572,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 2.2940557011701572,
+      "fairPrice": 1294.5638905598717,
+      "reverseValue": 4641.40803048616,
+      "reverseRatio": 1.002640452185192,
+      "reverseGap": 0.0026404521851919327,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.4927651608374459,
+      "reverseCagr5": 0.31148822770618345,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 1.9,
+          "reverseGrowth": 1.8,
+          "authorProfit": 299.946180405239,
+          "reverseProfit": 289.60320866712726
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.7,
+          "reverseGrowth": 0.1,
+          "authorProfit": 509.90850668890624,
+          "reverseProfit": 318.56352953384004
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.5,
+          "reverseGrowth": 0.08,
+          "authorProfit": 764.8627600333593,
+          "reverseProfit": 344.04861189654724
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.08,
+          "authorProfit": 994.3215880433671,
+          "reverseProfit": 371.57250084827103
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.25,
+          "reverseGrowth": 0.08,
+          "authorProfit": 1242.9019850542088,
+          "reverseProfit": 401.29830091613275
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.08,
+          "authorProfit": 1491.4823820650506,
+          "reverseProfit": 433.4021649894234
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.08,
+          "authorProfit": 1715.204739374808,
+          "reverseProfit": 468.0743381885773
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.08,
+          "authorProfit": 1886.725213312289,
+          "reverseProfit": 505.5202852436635
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1981.0614739779037,
+          "reverseProfit": 530.7962995058467
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2080.114547676799,
+          "reverseProfit": 557.3361144811391
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2184.120275060639,
+          "reverseProfit": 585.2029202051962
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2293.326288813671,
+          "reverseProfit": 614.463066215456
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2407.9926032543544,
+          "reverseProfit": 645.1862195262288
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2528.3922334170725,
+          "reverseProfit": 677.4455305025402
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2654.811845087926,
+          "reverseProfit": 711.3178070276673
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2787.5524373423223,
+          "reverseProfit": 746.8836973790507
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2926.9300592094387,
+          "reverseProfit": 784.2278822480032
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 3073.276562169911,
+          "reverseProfit": 823.4392763604034
+        }
+      ],
+      "sourceFile": "中际旭创简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "601138",
+      "name": "工业富联",
+      "asOf": "2026-11-18",
+      "price": 35.9,
+      "shares": 198.44092284,
+      "marketCap": 7124.029129956,
+      "value": 15752.140046042121,
+      "ratio": 2.2111279668699795,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 1.2111279668699795,
+      "fairPrice": 79.37949401063227,
+      "reverseValue": 7829.900089602814,
+      "reverseRatio": 1.0990831096799816,
+      "reverseGap": 0.09908310967998157,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.1634833857252811,
+      "reverseCagr5": 0.13766182604271582,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.5,
+          "reverseGrowth": 0.5,
+          "authorProfit": 511.92315067610946,
+          "reverseProfit": 511.92315067610946
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.4,
+          "reverseGrowth": 0.0,
+          "authorProfit": 716.6924109465532,
+          "reverseProfit": 511.92315067610946
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.35,
+          "reverseGrowth": 0.05,
+          "authorProfit": 967.5347547778468,
+          "reverseProfit": 537.5193082099149
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.1,
+          "authorProfit": 1161.0417057334162,
+          "reverseProfit": 591.2712390309065
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.1,
+          "authorProfit": 1393.2500468800993,
+          "reverseProfit": 650.3983629339972
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 1532.5750515681093,
+          "reverseProfit": 715.4381992273969
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 1685.8325567249203,
+          "reverseProfit": 786.9820191501367
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 1854.4158123974125,
+          "reverseProfit": 865.6802210651505
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1947.1366030172833,
+          "reverseProfit": 908.9642321184081
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2044.4934331681475,
+          "reverseProfit": 954.4124437243285
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2146.7181048265547,
+          "reverseProfit": 1002.1330659105449
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2254.0540100678827,
+          "reverseProfit": 1052.2397192060723
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2366.756710571277,
+          "reverseProfit": 1104.851705166376
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2485.094546099841,
+          "reverseProfit": 1160.0942904246947
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2609.349273404833,
+          "reverseProfit": 1218.0990049459294
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2739.816737075075,
+          "reverseProfit": 1279.003955193226
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2876.807573928829,
+          "reverseProfit": 1342.9541529528872
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 3020.64795262527,
+          "reverseProfit": 1410.1018606005316
+        }
+      ],
+      "sourceFile": "工业富联简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "asOf": "2026-11-18",
+      "price": 71.76,
+      "shares": 19.45390732,
+      "marketCap": 1396.0123892832,
+      "value": 3063.7383464027816,
+      "ratio": 2.1946354988840007,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 1.1946354988840007,
+      "fairPrice": 157.4870433999159,
+      "reverseValue": 1417.1494488787434,
+      "reverseRatio": 1.0151410257944748,
+      "reverseGap": 0.01514102579447485,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 1.1297356898332875,
+      "reverseCagr5": 0.649732500863599,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 6.5,
+          "reverseGrowth": 6.0,
+          "authorProfit": 74.06913842020916,
+          "reverseProfit": 69.13119585886187
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.9,
+          "reverseGrowth": 0.2,
+          "authorProfit": 140.7313629983974,
+          "reverseProfit": 82.95743503063424
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.4,
+          "reverseGrowth": 0.15,
+          "authorProfit": 197.02390819775636,
+          "reverseProfit": 95.40105028522937
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.15,
+          "authorProfit": 236.42868983730762,
+          "reverseProfit": 109.71120782801377
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.1,
+          "authorProfit": 271.89299331290374,
+          "reverseProfit": 120.68232861081516
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 299.0822926441941,
+          "reverseProfit": 132.7505614718967
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 328.9905219086136,
+          "reverseProfit": 146.02561761908638
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 361.88957409947494,
+          "reverseProfit": 160.62817938099502
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 379.9840528044487,
+          "reverseProfit": 168.65958835004477
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 398.98325544467116,
+          "reverseProfit": 177.09256776754702
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 418.93241821690475,
+          "reverseProfit": 185.9471961559244
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 439.87903912775,
+          "reverseProfit": 195.24455596372061
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 461.8729910841375,
+          "reverseProfit": 205.00678376190666
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 484.96664063834436,
+          "reverseProfit": 215.257122950002
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 509.2149726702616,
+          "reverseProfit": 226.01997909750213
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 534.6757213037747,
+          "reverseProfit": 237.32097805237726
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 561.4095073689634,
+          "reverseProfit": 249.18702695499613
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 589.4799827374117,
+          "reverseProfit": 261.646378302746
+        }
+      ],
+      "sourceFile": "东山精密简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "002353",
+      "name": "杰瑞股份",
+      "asOf": "2026-11-18",
+      "price": 70.45,
+      "shares": 10.23855833,
+      "marketCap": 721.3064343485,
+      "value": 1515.211583260622,
+      "ratio": 2.1006489213273065,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 1.1006489213273065,
+      "fairPrice": 147.99071650750875,
+      "reverseValue": 743.8140960734286,
+      "reverseRatio": 1.0312040218319387,
+      "reverseGap": 0.03120402183193871,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.23200896715798502,
+      "reverseCagr5": 0.1551725446621517,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.1,
+          "authorProfit": 39.27420546207573,
+          "reverseProfit": 33.23202000637177
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.9,
+          "reverseGrowth": 0.7,
+          "authorProfit": 74.62099037794388,
+          "reverseProfit": 56.49443401083201
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.0,
+          "authorProfit": 97.00728749132705,
+          "reverseProfit": 56.49443401083201
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.0,
+          "authorProfit": 116.40874498959245,
+          "reverseProfit": 56.49443401083201
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.1,
+          "authorProfit": 133.8700567380313,
+          "reverseProfit": 62.14387741191521
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 147.25706241183445,
+          "reverseProfit": 68.35826515310674
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 161.9827686530179,
+          "reverseProfit": 75.19409166841743
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 178.1810455183197,
+          "reverseProfit": 82.71350083525918
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 187.0900977942357,
+          "reverseProfit": 86.84917587702215
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 196.4446026839475,
+          "reverseProfit": 91.19163467087326
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 206.26683281814488,
+          "reverseProfit": 95.75121640441692
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 216.58017445905213,
+          "reverseProfit": 100.53877722463777
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 227.40918318200474,
+          "reverseProfit": 105.56571608586967
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 238.779642341105,
+          "reverseProfit": 110.84400189016316
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 250.71862445816024,
+          "reverseProfit": 116.38620198467132
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 263.25455568106827,
+          "reverseProfit": 122.20551208390489
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 276.41728346512167,
+          "reverseProfit": 128.31578768810013
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 290.23814763837777,
+          "reverseProfit": 134.73157707250513
+        }
+      ],
+      "sourceFile": "杰瑞股份简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "300972",
+      "name": "万辰集团",
+      "asOf": "2026-11-18",
+      "price": 136.9,
+      "shares": 1.98518799,
+      "marketCap": 271.772235831,
+      "value": 497.66919052364096,
+      "ratio": 1.8311995300105406,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.8311995300105406,
+      "fairPrice": 250.69121565844299,
+      "reverseValue": 280.2857950847647,
+      "reverseRatio": 1.031326081664423,
+      "reverseGap": 0.03132608166442297,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.21305196819470762,
+      "reverseCagr5": 0.1449944029192145,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.9,
+          "reverseGrowth": 0.7,
+          "authorProfit": 24.266418282168726,
+          "reverseProfit": 21.71205846299307
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.0,
+          "authorProfit": 29.119701938602468,
+          "reverseProfit": 21.71205846299307
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.05,
+          "authorProfit": 34.94364232632296,
+          "reverseProfit": 22.797661386142725
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 38.43800655895526,
+          "reverseProfit": 23.937544455449864
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 42.28180721485079,
+          "reverseProfit": 25.134421678222356
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 46.50998793633587,
+          "reverseProfit": 26.391142762133477
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 51.16098672996946,
+          "reverseProfit": 27.71069990024015
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 56.27708540296641,
+          "reverseProfit": 29.09623489525216
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 59.09093967311473,
+          "reverseProfit": 30.551046640014768
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 62.04548665677047,
+          "reverseProfit": 32.078598972015506
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 65.147760989609,
+          "reverseProfit": 33.682528920616285
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 68.40514903908945,
+          "reverseProfit": 35.3666553666471
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 71.82540649104392,
+          "reverseProfit": 37.13498813497946
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 75.41667681559612,
+          "reverseProfit": 38.99173754172843
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 79.18751065637593,
+          "reverseProfit": 40.94132441881486
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 83.14688618919473,
+          "reverseProfit": 42.9883906397556
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 87.30423049865448,
+          "reverseProfit": 45.13781017174338
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 91.66944202358721,
+          "reverseProfit": 47.39470068033055
+        }
+      ],
+      "sourceFile": "万辰集团简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "asOf": "2026-11-18",
+      "price": 238.5,
+      "shares": 46.27249686,
+      "marketCap": 11035.99050111,
+      "value": 17448.09924616016,
+      "ratio": 1.5810179652116618,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.5810179652116618,
+      "fairPrice": 377.0727847029814,
+      "reverseValue": 10994.635372523026,
+      "reverseRatio": 0.9962527034992632,
+      "reverseGap": -0.0037472965007367964,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.11860370214338922,
+      "reverseCagr5": 0.09064012388065446,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.2,
+          "authorProfit": 837.7950190118369,
+          "reverseProfit": 773.3492483186186
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.22,
+          "reverseGrowth": 0.08,
+          "authorProfit": 1022.109923194441,
+          "reverseProfit": 835.2171881841082
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.08,
+          "authorProfit": 1175.426411673607,
+          "reverseProfit": 902.0345632388369
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1351.740373424648,
+          "reverseProfit": 947.1362914007788
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1486.914410767113,
+          "reverseProfit": 994.4931059708177
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1635.6058518438244,
+          "reverseProfit": 1044.2177612693586
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1799.166437028207,
+          "reverseProfit": 1096.4286493328266
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 1979.0830807310278,
+          "reverseProfit": 1151.250081799468
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2078.0372347675793,
+          "reverseProfit": 1208.8125858894414
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2181.9390965059583,
+          "reverseProfit": 1269.2532151839134
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2291.036051331256,
+          "reverseProfit": 1332.715875943109
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2405.587853897819,
+          "reverseProfit": 1399.3516697402645
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2525.86724659271,
+          "reverseProfit": 1469.3192532272778
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2652.160608922346,
+          "reverseProfit": 1542.7852158886417
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2784.7686393684635,
+          "reverseProfit": 1619.9244766830739
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 2924.007071336887,
+          "reverseProfit": 1700.9207005172277
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 3070.2074249037314,
+          "reverseProfit": 1785.9667355430893
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 3223.7177961489183,
+          "reverseProfit": 1875.265072320244
+        }
+      ],
+      "sourceFile": "宁德时代简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "asOf": "2026-11-18",
+      "price": 72.9,
+      "shares": 19.3443815,
+      "marketCap": 1410.20541135,
+      "value": 2219.0795827373,
+      "ratio": 1.5735860640422297,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.5735860640422297,
+      "fairPrice": 114.71442406867854,
+      "reverseValue": 1398.100037616681,
+      "reverseRatio": 0.9914158791081857,
+      "reverseGap": -0.008584120891814262,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.3794620881905604,
+      "reverseCagr5": 0.2826406442193592,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.6,
+          "reverseGrowth": 0.75,
+          "authorProfit": 60.851759118813725,
+          "reverseProfit": 66.55661153620251
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.5,
+          "reverseGrowth": 0.25,
+          "authorProfit": 91.27763867822058,
+          "reverseProfit": 83.19576442025314
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.45,
+          "reverseGrowth": 0.2,
+          "authorProfit": 132.35257608341985,
+          "reverseProfit": 99.83491730430377
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.15,
+          "authorProfit": 158.8230913001038,
+          "reverseProfit": 114.81015489994932
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.15,
+          "authorProfit": 190.58770956012458,
+          "reverseProfit": 132.0316781349417
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.1,
+          "authorProfit": 219.17586599414324,
+          "reverseProfit": 145.2348459484359
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 241.09345259355757,
+          "reverseProfit": 159.7583305432795
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 265.20279785291336,
+          "reverseProfit": 175.73416359760745
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 278.46293774555903,
+          "reverseProfit": 184.52087177748783
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 292.38608463283697,
+          "reverseProfit": 193.74691536636223
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 307.00538886447885,
+          "reverseProfit": 203.43426113468036
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 322.3556583077028,
+          "reverseProfit": 213.6059741914144
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 338.47344122308795,
+          "reverseProfit": 224.28627290098513
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 355.3971132842424,
+          "reverseProfit": 235.50058654603438
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 373.1669689484545,
+          "reverseProfit": 247.2756158733361
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 391.8253173958772,
+          "reverseProfit": 259.6393966670029
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 411.4165832656711,
+          "reverseProfit": 272.6213665003531
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 431.98741242895466,
+          "reverseProfit": 286.25243482537076
+        }
+      ],
+      "sourceFile": "沪电股份简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [
+        "上表从 2026 年计入折现，下表从 2025 年计入折现。"
+      ],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "603268",
+      "name": "松发股份",
+      "asOf": "2026-11-18",
+      "price": 168.57,
+      "shares": 10.18716941,
+      "marketCap": 1717.2511474437,
+      "value": 2493.090315301126,
+      "ratio": 1.451791323017801,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.451791323017801,
+      "fairPrice": 244.72846332111072,
+      "reverseValue": 1793.7025665282436,
+      "reverseRatio": 1.044519649439949,
+      "reverseGap": 0.044519649439948905,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.7865666635445929,
+      "reverseCagr5": 0.4607672979721853,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 2.5,
+          "reverseGrowth": 2.3,
+          "authorProfit": 83.05172881050507,
+          "reverseProfit": 78.30591573561905
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.9,
+          "reverseGrowth": 0.6,
+          "authorProfit": 157.79828473995963,
+          "reverseProfit": 125.28946517699049
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.25,
+          "reverseGrowth": 0.08,
+          "authorProfit": 197.24785592494953,
+          "reverseProfit": 135.31262239114974
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.08,
+          "authorProfit": 216.97264151744452,
+          "reverseProfit": 146.13763218244173
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.08,
+          "authorProfit": 238.66990566918898,
+          "reverseProfit": 157.82864275703707
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.08,
+          "authorProfit": 250.60340095264843,
+          "reverseProfit": 170.45493417760005
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.08,
+          "authorProfit": 263.1335710002809,
+          "reverseProfit": 184.09132891180806
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.08,
+          "authorProfit": 276.29024955029496,
+          "reverseProfit": 198.8186352247527
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 290.1047620278097,
+          "reverseProfit": 208.75956698599035
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 304.6100001292002,
+          "reverseProfit": 219.19754533528987
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 319.84050013566025,
+          "reverseProfit": 230.15742260205437
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 335.8325251424433,
+          "reverseProfit": 241.6652937321571
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 352.62415139956545,
+          "reverseProfit": 253.74855841876496
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 370.25535896954375,
+          "reverseProfit": 266.4359863397032
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 388.7681269180209,
+          "reverseProfit": 279.7577856566884
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 408.206533263922,
+          "reverseProfit": 293.7456749395228
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 428.6168599271181,
+          "reverseProfit": 308.432958686499
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 450.04770292347405,
+          "reverseProfit": 323.8546066208239
+        }
+      ],
+      "sourceFile": "松发股份简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "603308",
+      "name": "应流股份",
+      "asOf": "2026-11-18",
+      "price": 27.4,
+      "shares": 7.28433921,
+      "marketCap": 199.59089435399997,
+      "value": 278.3177566329307,
+      "ratio": 1.394441151905951,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.39444115190595097,
+      "fairPrice": 38.20768756222305,
+      "reverseValue": 203.6538903345543,
+      "reverseRatio": 1.0203566199435334,
+      "reverseGap": 0.02035661994353344,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.4831446406724753,
+      "reverseCagr5": 0.36264460937900056,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.5,
+          "reverseGrowth": 0.5,
+          "authorProfit": 5.584611554562116,
+          "reverseProfit": 5.584611554562116
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.5,
+          "reverseGrowth": 0.5,
+          "authorProfit": 8.376917331843174,
+          "reverseProfit": 8.376917331843174
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.5,
+          "reverseGrowth": 0.45,
+          "authorProfit": 12.565375997764761,
+          "reverseProfit": 12.146530131172602
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.4,
+          "reverseGrowth": 0.2,
+          "authorProfit": 17.591526396870663,
+          "reverseProfit": 14.575836157407121
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.2,
+          "authorProfit": 22.86898431593186,
+          "reverseProfit": 17.491003388888544
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.15,
+          "authorProfit": 27.44278117911823,
+          "reverseProfit": 20.114653897221825
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.1,
+          "authorProfit": 31.559198355985963,
+          "reverseProfit": 22.126119286944007
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 34.71511819158456,
+          "reverseProfit": 24.33873121563841
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 36.45087410116379,
+          "reverseProfit": 25.555667776420332
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 38.273417806221985,
+          "reverseProfit": 26.83345116524135
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 40.18708869653309,
+          "reverseProfit": 28.175123723503418
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 42.19644313135974,
+          "reverseProfit": 29.58387990967859
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 44.30626528792773,
+          "reverseProfit": 31.063073905162522
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 46.521578552324115,
+          "reverseProfit": 32.61622760042065
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 48.847657479940324,
+          "reverseProfit": 34.24703898044169
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 51.29004035393734,
+          "reverseProfit": 35.95939092946377
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 53.85454237163421,
+          "reverseProfit": 37.75736047593696
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 56.547269490215925,
+          "reverseProfit": 39.64522849973381
+        }
+      ],
+      "sourceFile": "应流股份简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "003010",
+      "name": "若羽臣",
+      "asOf": "2026-11-18",
+      "price": 26.6,
+      "shares": 3.11059476,
+      "marketCap": 82.74182061600001,
+      "value": 113.71142211048975,
+      "ratio": 1.37429199966747,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.37429199966747007,
+      "fairPrice": 36.55616719115471,
+      "reverseValue": 86.33822628185133,
+      "reverseRatio": 1.0434653919756254,
+      "reverseGap": 0.04346539197562538,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.4910579097207044,
+      "reverseCagr5": 0.343927506026241,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.7,
+          "reverseGrowth": 0.7,
+          "authorProfit": 3.216421220964314,
+          "reverseProfit": 3.216421220964314
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.5,
+          "reverseGrowth": 0.5,
+          "authorProfit": 4.824631831446471,
+          "reverseProfit": 4.824631831446471
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.35,
+          "reverseGrowth": 0.3,
+          "authorProfit": 6.513252972452736,
+          "reverseProfit": 6.272021380880412
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.15,
+          "authorProfit": 8.467228864188558,
+          "reverseProfit": 7.212824588012474
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.15,
+          "authorProfit": 10.160674637026268,
+          "reverseProfit": 8.294748276214344
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 11.176742100728896,
+          "reverseProfit": 9.12422310383578
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 12.294416310801786,
+          "reverseProfit": 10.03664541421936
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 13.523857941881966,
+          "reverseProfit": 11.040309955641296
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 14.200050838976065,
+          "reverseProfit": 11.592325453423362
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 14.910053380924868,
+          "reverseProfit": 12.17194172609453
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 15.655556049971112,
+          "reverseProfit": 12.780538812399257
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 16.43833385246967,
+          "reverseProfit": 13.41956575301922
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 17.260250545093154,
+          "reverseProfit": 14.090544040670183
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 18.12326307234781,
+          "reverseProfit": 14.795071242703694
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 19.029426225965203,
+          "reverseProfit": 15.534824804838879
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 19.980897537263463,
+          "reverseProfit": 16.311566045080824
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 20.979942414126636,
+          "reverseProfit": 17.127144347334866
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 22.02893953483297,
+          "reverseProfit": 17.98350156470161
+        }
+      ],
+      "sourceFile": "若羽臣简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [
+        "上表从 2026 年计入折现，下表从 2025 年计入折现。"
+      ],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "001232",
+      "name": "嘉立创",
+      "asOf": "2026-11-18",
+      "price": 166.71,
+      "shares": 5.5556,
+      "marketCap": 926.174076,
+      "value": 1101.357493031092,
+      "ratio": 1.1891473984973555,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.1891473984973555,
+      "fairPrice": 198.24276280349412,
+      "reverseValue": 920.6528155819059,
+      "reverseRatio": 0.9940386364063011,
+      "reverseGap": -0.005961363593698921,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.6346604051126226,
+      "reverseCagr5": 0.4445381778911852,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.95,
+          "reverseGrowth": 0.95,
+          "authorProfit": 25.473122752349997,
+          "reverseProfit": 25.392765696436996
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.6,
+          "reverseGrowth": 0.6,
+          "authorProfit": 40.75699640376,
+          "reverseProfit": 40.6284251142992
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.45,
+          "reverseGrowth": 0.4,
+          "authorProfit": 59.097644785452,
+          "reverseProfit": 56.87979516001887
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.2,
+          "authorProfit": 76.8269382210876,
+          "reverseProfit": 68.25575419202265
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.2,
+          "authorProfit": 92.19232586530512,
+          "reverseProfit": 81.90690503042718
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.1,
+          "authorProfit": 110.63079103836614,
+          "reverseProfit": 90.09759553346991
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 121.69387014220277,
+          "reverseProfit": 99.10735508681691
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 133.86325715642306,
+          "reverseProfit": 109.0180905954986
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 140.55642001424422,
+          "reverseProfit": 114.46899512527354
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 147.58424101495643,
+          "reverseProfit": 120.19244488153721
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 154.96345306570427,
+          "reverseProfit": 126.20206712561408
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 162.7116257189895,
+          "reverseProfit": 132.5121704818948
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 170.84720700493898,
+          "reverseProfit": 139.13777900598956
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 179.38956735518593,
+          "reverseProfit": 146.09466795628904
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 188.35904572294524,
+          "reverseProfit": 153.3994013541035
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 197.77699800909252,
+          "reverseProfit": 161.06937142180868
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 207.66584790954715,
+          "reverseProfit": 169.12283999289912
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 218.0491403050245,
+          "reverseProfit": 177.57898199254407
+        }
+      ],
+      "sourceFile": "嘉立创简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [
+        "2025 年净利润基数分别为上表 13.06 亿元、下表 13.02 亿元。"
+      ],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    },
+    {
+      "code": "301606",
+      "name": "绿联科技",
+      "asOf": "2026-11-18",
+      "price": 61.02,
+      "shares": 4.14909806,
+      "marketCap": 253.1779636212,
+      "value": 298.00454081365893,
+      "ratio": 1.1770556036998843,
+      "discountRate": 0.1214,
+      "terminalGrowth": 0.05,
+      "upside": 0.17705560369988427,
+      "fairPrice": 71.82393293776694,
+      "reverseValue": 251.82782609019233,
+      "reverseRatio": 0.9946672391558227,
+      "reverseGap": -0.005332760844177331,
+      "reverseDiscountRate": 0.1214,
+      "reverseTerminalGrowth": 0.05,
+      "reverseCagr3": 0.34938243358262455,
+      "reverseCagr5": 0.265785648819181,
+      "years": [
+        {
+          "year": 2026,
+          "authorGrowth": 0.4,
+          "reverseGrowth": 0.4,
+          "authorProfit": 9.448997047542337,
+          "reverseProfit": 9.448997047542337
+        },
+        {
+          "year": 2027,
+          "authorGrowth": 0.35,
+          "reverseGrowth": 0.35,
+          "authorProfit": 12.756146014182155,
+          "reverseProfit": 12.756146014182155
+        },
+        {
+          "year": 2028,
+          "authorGrowth": 0.3,
+          "reverseGrowth": 0.3,
+          "authorProfit": 16.582989818436804,
+          "reverseProfit": 16.582989818436804
+        },
+        {
+          "year": 2029,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.15,
+          "authorProfit": 19.899587782124165,
+          "reverseProfit": 19.070438291202322
+        },
+        {
+          "year": 2030,
+          "authorGrowth": 0.2,
+          "reverseGrowth": 0.15,
+          "authorProfit": 23.879505338549,
+          "reverseProfit": 21.93100403488267
+        },
+        {
+          "year": 2031,
+          "authorGrowth": 0.15,
+          "reverseGrowth": 0.1,
+          "authorProfit": 27.461431139331346,
+          "reverseProfit": 24.12410443837094
+        },
+        {
+          "year": 2032,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 30.207574253264482,
+          "reverseProfit": 26.536514882208035
+        },
+        {
+          "year": 2033,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.1,
+          "authorProfit": 33.22833167859093,
+          "reverseProfit": 29.19016637042884
+        },
+        {
+          "year": 2034,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 36.55116484645003,
+          "reverseProfit": 30.649674688950284
+        },
+        {
+          "year": 2035,
+          "authorGrowth": 0.1,
+          "reverseGrowth": 0.05,
+          "authorProfit": 40.206281331095035,
+          "reverseProfit": 32.1821584233978
+        },
+        {
+          "year": 2036,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 42.21659539764979,
+          "reverseProfit": 33.791266344567696
+        },
+        {
+          "year": 2037,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 44.32742516753228,
+          "reverseProfit": 35.48082966179608
+        },
+        {
+          "year": 2038,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 46.5437964259089,
+          "reverseProfit": 37.25487114488588
+        },
+        {
+          "year": 2039,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 48.87098624720435,
+          "reverseProfit": 39.117614702130176
+        },
+        {
+          "year": 2040,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 51.31453555956457,
+          "reverseProfit": 41.07349543723669
+        },
+        {
+          "year": 2041,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 53.880262337542796,
+          "reverseProfit": 43.12717020909852
+        },
+        {
+          "year": 2042,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 56.57427545441994,
+          "reverseProfit": 45.28352871955345
+        },
+        {
+          "year": 2043,
+          "authorGrowth": 0.05,
+          "reverseGrowth": 0.05,
+          "authorProfit": 59.40298922714094,
+          "reverseProfit": 47.547705155531126
+        }
+      ],
+      "sourceFile": "绿联科技简单价值评估系统.xlsx",
+      "sourceSheet": "未来场景评估",
+      "notes": [],
+      "sourceCells": {
+        "author": {
+          "growthRange": "I7:Z7",
+          "valueCell": "AB10",
+          "marketCapCell": "AB11",
+          "ratioCell": "AB12",
+          "asOfCell": "AC1",
+          "priceCell": "AC5",
+          "baseProfitCell": "H8"
+        },
+        "reverse": {
+          "growthRange": "I22:Z22",
+          "valueCell": "AB25",
+          "marketCapCell": "AB26",
+          "ratioCell": "AB27",
+          "asOfCell": "AC16",
+          "priceCell": "AC20",
+          "baseProfitCell": "H23"
+        }
+      }
+    }
+  ]
+}

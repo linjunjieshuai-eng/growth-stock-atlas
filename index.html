@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#183d33"><meta name="robots" content="noindex,nofollow"><title>成长股估值看板 · 成长股研究室</title><link rel="icon" type="image/svg+xml" href="./mark.svg"><link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body>
+<a href="#workspace" class="skip">跳到内容</a>
+<header class="mast"><div class="frame mast-inner">
+ <a href="#overview" class="brand"><img src="./mark.svg" width="32" height="32" alt="">成长股研究室</a>
+ <nav aria-label="主导航"><a id="nav-overview" href="#overview" aria-current="page">估值总览</a><a id="nav-reports" href="#reports">研究报告</a></nav>
+ <button class="method-btn" id="method" type="button"><span class="info-mark" aria-hidden="true">i</span><span>估值口径</span></button>
+</div></header>
+<main class="frame" id="workspace" tabindex="-1">
+ <section id="overview">
+ <div class="intro"><div><div class="dateline"><i></i><span id="asof">工作簿快照</span></div><h1>成长股估值看板</h1><p>对照个人估值与市场定价，查看每家公司需要兑现的利润增长。</p></div>
+ <dl class="counts"><div><dt>覆盖公司</dt><dd id="coverage">—</dd></div><div><dt>估值空间中位数</dt><dd id="median-space">—</dd></div><div><dt>研究报告</dt><dd id="report-count">—</dd></div></dl></div>
+ <div class="charts">
+ <section class="chart-card leaders"><div class="chart-head"><div><h2>估值空间前五</h2><p>个人估值相对表内市值的空间</p></div><a href="#ranking" class="all-rank">完整排名 <span aria-hidden="true">↘</span></a></div><div id="bars" class="bars"></div><div class="bar-key"><i></i>点击公司可切换增长路径</div></section>
+ <section class="chart-card growth"><div class="chart-head"><div><h2>净利润增长路径</h2><p id="growth-caption">未来五年逐年增速</p></div><label class="chooser"><select id="chart-stock" aria-label="选择图表公司"></select><span aria-hidden="true">⌄</span></label></div><div class="plot" id="trend"></div><div class="plot-key"><span><i class="line own"></i>个人预测</span><span><i class="line implied"></i>现价反推</span></div></section>
+ </div>
+ <section id="ranking" class="ranking"><div class="ranking-bar"><div class="section-title"><h2>股票池排名</h2><span id="result-count"></span></div><div class="filters"><label class="search"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.7"/><path d="m10.6 10.6 3.5 3.5"/></svg><input type="search" id="query" aria-label="搜索公司名称或代码" placeholder="搜索公司或代码"></label><label class="type-filter"><select id="report-filter" aria-label="按报告状态筛选"><option value="all">全部公司</option><option value="yes">已有报告</option><option value="no">待补报告</option></select><span aria-hidden="true">⌄</span></label></div></div>
+ <div class="table-shell"><table class="rank-table"><thead><tr><th scope="col">排名</th><th scope="col">公司</th><th scope="col" class="num">表内股价<small>元 / 股</small></th><th scope="col" class="num">个人估值<small>元 / 股</small></th><th scope="col" class="num rank-sort">估值空间 ↓</th><th scope="col" class="num">现价反推增速<small id="cagr-period">前三年复合</small></th><th scope="col" class="report-col">研究报告</th><th scope="col"><span class="sr-only">估值详情</span></th></tr></thead><tbody id="stock-rows"></tbody></table><div id="no-results" hidden>没有匹配的公司。<button type="button" id="reset">清除筛选</button></div></div>
+ <p class="table-note">点击公司查看两组估值和完整年度路径。估值空间以工作簿收盘价计算；反推增速为下表前三个预测年的净利润复合增速。</p></section>
+ </section>
+ <section id="library" hidden><div class="intro library-intro"><div><div class="dateline"><i></i>个股研究</div><h1>研究报告</h1><p id="library-meta"></p></div></div><div class="library-list" id="report-list"></div></section>
+ <p id="error" role="alert" hidden></p><noscript><p>请开启 JavaScript 以读取估值数据和报告。</p></noscript>
+</main>
+<footer class="frame"><span><img src="./mark.svg" alt="" width="19" height="19">成长股研究室</span><span>数据来源&nbsp; · &nbsp;个人估值工作簿及个股研究报告</span></footer>
+<dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-top"><span id="dialog-label"></span><button id="close-dialog" type="button" class="close" aria-label="关闭">×</button></div><div class="dialog-body" id="dialog-body"></div></dialog>
+</body></html>
